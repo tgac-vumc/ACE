@@ -1,7 +1,5 @@
 # ACE
-
 Absolute Copy number Estimation using low-coverage whole genome sequencing data
-
 This readme only contains an executive summary of ACE. The accompanying paper is published in Bioinformatics. For now, some info is in here, and tons of info is in the R documentation. Additionally, a vignette is available which is written more or less as a guide and walkthrough. 
 
 ### Installation
